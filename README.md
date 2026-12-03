@@ -1,8 +1,9 @@
 # <img src="./Headshot1.jpg" style="height: 175px;" />&nbsp; Justin Yirka
 
-Quantum Computing Researcher at [Blanqet](https://blanqet.net/)    
-Ph.D. in Computer Science    
-Quantum Computing: complexity theory, quantum algorithms, and real-world applications    
+Quantum Computing Researcher Scientist at [BlueQubit](https://www.bluequbit.io/)  
+Ph.D. in Computer Science  
+Quantum Computing: complexity theory, quantum algorithms, and real-world applications  
+Philadelphia, PA, USA  
 
 ##### [Resume](./resume-Justin-Yirka.pdf) ⸻ [Curriculum Vitae](./CV-Justin-Yirka.pdf)
 
@@ -25,10 +26,9 @@ In other words, I studied what quantum computers can do, what they cannot do, an
 
 Some of my projects have explored the difficulty of computing properties in low-energy quantum systems, quantifying the amount of useful information in a quantum state, and the robustness of quantum algorithmic speed-ups to changes in the query input model.  
 
-Now, I am now a Quantum Computing Researcher at [Blanqet](https://blanqet.net/), a startup pursuing real-world applications of quantum computation and quantum communication.  
+Now, I am now a Quantum Computing Research Scientist at [BlueQubit](https://bluequbit.io/), a startup pursuing scientific quantum advantage.  
 
-Fun facts: I've traveled to 11 countries, visited 25 US states, and lived in Maryland, New Mexico, Texas, Virginia, and (soon) Pennsylvania.  
-In high school and college (club), I played lacrosse.  
+I'm now living in Philadelphia, PA.  
 
 ***
 
@@ -39,7 +39,7 @@ In high school and college (club), I played lacrosse.
 - **Ph.D. in Computer Science** \| May 2025  
 - **M.S. in Computer Science** \| 2022  
 Advised by [Scott Aaronson](https://www.scottaaronson.com/)  
-Dissertation "Quantum complexity of physically inspired problems and computational resources", [doi:10.26153/tsw/61157](https://doi.org/10.26153/tsw/61157)  
+Ph.D. Dissertation "Quantum complexity of physically inspired problems and computational resources", [doi:10.26153/tsw/61157](https://doi.org/10.26153/tsw/61157)  
 
 #### Virginia Commonwealth University (VCU)  
 
@@ -48,9 +48,10 @@ Dissertation "Quantum complexity of physically inspired problems and computation
 
 
 ### Work Experience
-  - **Quantum Computing Researcher** | [Blanqet](https://blanqet.net/) | August 2025 - Present    
-  Researcher for a UChicago-affiliated startup focused on real-world applications of quantum computing and quantum communication. Blanqet is based in Chicago, and I work remotely from Austin. I am full-time employee \#2 at Blanqet.    
-  Check out the group of founders [here](https://blanqet.net/team), including Scott Aaronson, David Awschalom, Bill Fefferman, Liang Jiang, and more.  
+  - **Quantum Computing Research Scientist** | [BlueQubit](https://www.bluequbit.io/) | October 2026 - Present    
+  Applying frontier AI models to quantum computing research at an early-stage (<20 person) startup focused on scientific quantum advantage. Working remotely.  
+  - **Quantum Computing Consultant** | [Blanqet](https://blanqet.net/) | August 2025 - October 2026  
+  Led research into applications of quantum networking to financial trading as full-time employee \#2 at a UChicago-affiliated startup with top researchers (e.g. Scott Aaronson, Liang Jiang, Sean Hallgren, and more).  
   - **R&D Intern** | Sandia National Laboratories | Summer 2023 - May 2025  
   Advised by Ojas Parekh and John Kallaugher  
   Topic: Hardness of approximating product states solutions for Hamiltonian optimization problems. Novel variant of Grover's (fault-tolerant) search algorithm with an alternative input model.  
