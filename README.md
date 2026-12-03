@@ -26,7 +26,7 @@ In other words, I studied what quantum computers can do, what they cannot do, an
 
 Some of my projects have explored the difficulty of computing properties in low-energy quantum systems, quantifying the amount of useful information in a quantum state, and the robustness of quantum algorithmic speed-ups to changes in the query input model.  
 
-Now, I am now a Quantum Computing Research Scientist at [BlueQubit](https://bluequbit.io/), a startup pursuing scientific quantum advantage.  
+Now, I am a Quantum Computing Research Scientist at [BlueQubit](https://bluequbit.io/), a startup pursuing scientific quantum advantage.  
 
 I'm now living in Philadelphia, PA.  
 
