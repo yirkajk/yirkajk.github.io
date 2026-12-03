@@ -4,7 +4,7 @@ Quantum Computing Researcher at [Blanqet](https://blanqet.net/)
 Ph.D. in Computer Science    
 Quantum Computing: complexity theory, quantum algorithms, and real-world applications    
 
-##### [Resume](./resume_JustinYirka_quantum.pdf) ⸻ [Curriculum Vitae](./CV_JYirka.pdf)
+##### [Resume](./resume-Justin-Yirka.pdf) ⸻ [Curriculum Vitae](./CV-Justin-Yirka.pdf)
 
 ##### Contact: [JustinYirka@gmail.com](mailto:justinyirka@gmail.com)
 
@@ -260,4 +260,4 @@ Click on a paper to expand and see the publication history and relevant links.
 
 ***
 
-*Last updated: Februrary 26, 2026*
+*Last updated: December 3, 2026*
